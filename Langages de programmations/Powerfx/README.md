@@ -4,6 +4,7 @@
   - [Introduction](#introduction)
   - [Commande interessantes](#commande-interessantes)
   - [Fonctions](#fonctions)
+  - [Menu intéressant](#menu-intéressant)
 
 ## Introduction 
 
@@ -44,3 +45,7 @@ IsBlanck()
 // Notification
 Notify("Texte"; NotificationType.Success)
 ```
+
+## Menu intéressant 
+
+Aller dans `Radius` pour arondir les angles d'un carré.
